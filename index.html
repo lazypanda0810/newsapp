@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News Authenticity Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>News Authenticity Checker</h1>
+        <textarea id="news-input" placeholder="Enter news text here..."></textarea>
+        <button id="verify-btn">Verify</button>
+        <div id="response-container">
+            <h2>Verification Result</h2>
+            <p><strong>Verdict:</strong> <span id="verdict"></span></p>
+            <p><strong>Confidence Level:</strong> <span id="confidence"></span></p>
+            <p><strong>Reasoning:</strong> <span id="reasoning"></span></p>
+            <p><strong>References:</strong> <ul id="references"></ul></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
